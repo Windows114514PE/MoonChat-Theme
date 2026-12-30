@@ -1,0 +1,11 @@
+/assets/
+/build/
+*.p12
+*.pem
+*.keystore
+*.jks
+*.apk*
+*.dex
+*.jar
+*.class
+__pycache__/
